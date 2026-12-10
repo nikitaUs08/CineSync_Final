@@ -206,7 +206,6 @@ async def fetch_movies_from_kp(genres: list[str] | None = None, min_year: int = 
 
 
 async def fetch_reviews_from_kp(kp_id: int) -> list[dict]:
-    """Загружает ровно 2 положительных и 1 негативный отзыв с Кинопоиска."""
     if not KP_API_KEY:
         return [
             {"author": "Зритель КП", "type": "POSITIVE", "text": "Отличная постановка и сильная актёрская игра."},

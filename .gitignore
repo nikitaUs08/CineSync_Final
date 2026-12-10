@@ -1,5 +1,7 @@
 .venv/
 __pycache__/
+*.pyc
 *.db
+.env
 .idea/
 .DS_Store

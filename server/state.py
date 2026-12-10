@@ -1,6 +1,6 @@
 from dataclasses import dataclass, field
 from websockets.asyncio.server import ServerConnection
-from database import Database
+from database.db import Database
 
 
 @dataclass

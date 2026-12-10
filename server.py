@@ -1,6 +1,6 @@
 import asyncio
 import websockets
-from api_parser import FALLBACK_MOVIES
+from api.kp_parser import FALLBACK_MOVIES
 from server.handlers import handle_client
 from server.state import db
 

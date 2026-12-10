@@ -1,6 +1,6 @@
 import asyncio
 from websockets.asyncio.server import ServerConnection
-from api_parser import FALLBACK_MOVIES, fetch_movies_from_kp, fetch_reviews_from_kp
+from api.kp_parser import FALLBACK_MOVIES, fetch_movies_from_kp, fetch_reviews_from_kp
 from server.state import ONLINE_USERS, ROOMS, Room, db
 from server.transport import broadcast_lobby_rooms, broadcast_room
 
