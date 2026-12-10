@@ -1,0 +1,6 @@
+PyQt6
+qasync
+websockets
+aiohttp
+aiosqlite
+certifi
